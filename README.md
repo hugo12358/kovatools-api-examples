@@ -59,3 +59,7 @@ Official runnable examples (**cURL**, **Node.js**, **Python**) for **[KovaTools 
 ## License
 
 Example scripts and documentation in this repository are licensed under the [MIT License](LICENSE).
+
+## Engineering Architecture Notes
+
+- **Engineering Deep-Dive**: [Why LLMs Quietly Break Excel Formulas and SRT Timestamps — Deterministic Code Locks](./docs/deterministic-code-locks.md) ([Gist mirror](https://gist.github.com/hugo12358/9cfd36e47863b261a65e3980b7e3d2fc))
