@@ -63,3 +63,6 @@ Example scripts and documentation in this repository are licensed under the [MIT
 ## Engineering Architecture Notes
 
 - **Engineering Deep-Dive**: [Why LLMs Quietly Break Excel Formulas and SRT Timestamps — Deterministic Code Locks](./docs/deterministic-code-locks.md) ([Gist mirror](https://gist.github.com/hugo12358/9cfd36e47863b261a65e3980b7e3d2fc))
+- **DEV Community Article**: [Why LLMs Quietly Break Excel Formulas and SRT Timestamps](https://dev.to/hugo12358/why-llms-quietly-break-excel-formulas-and-srt-timestamps-and-how-we-fixed-it-with-deterministic-1f0c)
+- **日本語ガイド (Japanese)**: [docs/ja-overview.md](./docs/ja-overview.md) ([Gist](https://gist.github.com/hugo12358/c3d57302d098462d82f387c5d6b542c3))
+- **Deutsch (German)**: [docs/de-overview.md](./docs/de-overview.md)
