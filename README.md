@@ -5,7 +5,7 @@
 [![LLMs.txt](https://img.shields.io/badge/GEO-%2Fllms.txt-0ea5e9)](https://kovatoolsstudio.com/llms.txt)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate.svg)](LICENSE)
 
-Official runnable examples (**cURL**, **Node.js**, **Python**) for **[KovaTools Studio](https://kovatoolsstudio.com)** — a zero-retention, no-login suite of **11 browser-local and private-GPU AI tools** for invoices, documents, spreadsheets, subtitles, contracts, resumes, CSV datasets, media, and developer workflows.
+Official runnable examples (**cURL**, **Node.js**, **Python**) for **[KovaTools Studio](https://kovatoolsstudio.com)** — a zero-retention, no-login suite of **20 browser-local and private-GPU AI suites + 14 Official-Statute Local-Law Advisory Packs (`/advisory`) + 12 Stateless Remote MCP Tools (`/api/mcp`, v12.0.0)** for invoices, documents, spreadsheets, subtitles, contracts, resumes, CSV datasets, media, and developer workflows.
 
 > **Design Principle: Code checks, the model reads.**
 > Deterministic parsers lock Excel `.xlsx` formulas, SRT/VTT millisecond timecodes, and JSON/YAML/PO i18n keys before LLM inference, and mathematically recompute invoice line items & VAT subtotals to catch hidden billing discrepancies.
@@ -33,6 +33,17 @@ Official runnable examples (**cURL**, **Node.js**, **Python**) for **[KovaTools 
 - **Multilingual Hubs**: [Deutsch](https://kovatoolsstudio.com/lang/de) · [日本語](https://kovatoolsstudio.com/lang/ja) · [Español](https://kovatoolsstudio.com/lang/es) · [Français](https://kovatoolsstudio.com/lang/fr) · [Português (BR)](https://kovatoolsstudio.com/lang/pt-br)
 
 ---
+
+
+---
+
+## NEW in V12 — 14 Local-Law Advisory Packs & 12 Keyless Remote MCP Tools
+
+- **Advisory Hub (14 Packs across US, CA, AU, SG, JP, EU, DE, UK)**: [kovatoolsstudio.com/advisory](https://kovatoolsstudio.com/advisory)
+  - Instant 25ms Stage-1 deterministic audit (`POST /api/advisory/rules`) + optional AI executive memo (`POST /api/advisory/run`) + live-formula `.xlsx` & `.docx` deliverables.
+  - Try instant 25ms sample audits (no login): [US Schedule C 2026](https://kovatoolsstudio.com/advisory/us-tax-schedule-c?autorun=sample) · [US Hospital Bill EOB](https://kovatoolsstudio.com/advisory/us-medbill-dispute?autorun=sample) · [EU/DE EN 16931 XRechnung](https://kovatoolsstudio.com/advisory/eu-de-vat-xrechnung?autorun=sample) · [Japan Reiwa 8 Invoice](https://kovatoolsstudio.com/advisory/jp-tax-invoice-reiwa8?autorun=sample)
+- **Stateless Remote MCP Endpoint (`v12.0.0`, 11/12 tools keyless)**: `https://kovatoolsstudio.com/api/mcp` — see [kovatools-mcp-server](https://github.com/hugo12358/kovatools-mcp-server)
+- **Launch Promo Pricing**: Free `$0` (DeepSeek Pro unlocked during Launch Access) · One-time Starter Pack `$1.99` · Pro Batch `$4.90` · 7-Day Ultra Sprint Pass `$9.90` (Claude red-team + Gemini Vision OCR, no auto-renew) · API Builder `$29/mo` · Team & Agency `$59/mo` → [kovatoolsstudio.com/pricing](https://kovatoolsstudio.com/pricing)
 
 ## Quick Start (REST API)
 
