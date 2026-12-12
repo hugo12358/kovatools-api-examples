@@ -9,6 +9,12 @@ Zero-retention, deterministic-first compliance, tax, invoice, and developer APIs
 - **MIT Stdio MCP Bridge**: https://github.com/hugo12358/kovatools-mcp-server
 - **Free Zero-Tracking Embed Widgets**: https://github.com/hugo12358/free-compliance-embed-widgets
 
+### ▶ Watch the 37s Live Demo (Invoice PDF → Live-Formula Excel & 25ms VAT Audit)
+
+[![Watch KovaTools Studio 37s Demo on YouTube](https://img.youtube.com/vi/iQrOHe85TG4/hqdefault.jpg)](https://www.youtube.com/watch?v=iQrOHe85TG4)
+
+- **Live Invoice Audit Sample (No Login)**: https://kovatoolsstudio.com/invoice-auditor?autorun=sample&utm_source=github&utm_medium=readme&utm_campaign=api_examples
+
 ---
 
 ## 1. Quickstart: Keyless Deterministic Advisory Rules (cURL)
