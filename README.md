@@ -117,7 +117,7 @@ console.log({ readinessScore: data.readinessScore, findings: data.findings.lengt
 ## Pricing & Promo
 
 - **Free Tier (`$0`, no login)**: All 11 deterministic keyless MCP tools, browser-local tools (LocalPDF, CSV Cleaner, EquityOps EU Pay Transparency), and Stage-1 deterministic advisory audits.
-- **Promo Code**: Use **`EARLYFREE`** at https://kovatoolsstudio.com/rewards for 60 free Pro credits.
+- **Transparent One-Time Packs (No Subscription)**: Single-document runs & 11 of 12 MCP tools are free with no API key; unlock 30 Pro batch runs for **$1.99**, 100 Pro batch runs for **$4.90**, or a **7-Day Ultra Sprint Pass ($9.90)** with Claude cross-checks & Vision OCR at https://kovatoolsstudio.com/pricing.
 - **Optional One-Time Packs (no forced subscription)**: Starter `$1.99` · Pro Batch `$4.90` · 7-Day Ultra Sprint `$9.90` · Ultra Monthly `$12.90`.
 
 *Note: Advisory packs provide deterministic preparation and compliance-readiness checks — not licensed legal, tax, or accounting advice.*
